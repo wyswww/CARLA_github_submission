@@ -1,0 +1,92 @@
+{
+  "id": "unprotected_left",
+  "name": "无保护左转与对向直行",
+  "description": "信号关闭，自车左转；对向直行车流量、车速和到达时机作为参数生成 1–3 辆直行车，测量左转与对向车流的冲突。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 40,
+  "weather": {
+    "cloudiness": 25.0,
+    "precipitation": 0.0,
+    "fog_density": 2.0,
+    "sun_altitude_angle": 45.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        264.2,
+        -296.49
+      ],
+      "toward_junction": true
+    },
+    "goal": [
+      301.85,
+      -330.0
+    ],
+    "target_speed": 5.0,
+    "controller": "basic_agent",
+    "obey_signals": false,
+    "turn_delay_s": 1.0
+  },
+  "traffic": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "vehicle_count": 1,
+    "vehicle_count_range": [
+      1,
+      3
+    ],
+    "arrival_gap_s": 0.8,
+    "arrival_gap_range": [
+      0.3,
+      1.8
+    ],
+    "base_delay_s": 1.5,
+    "spawn_stagger_m": 10.0,
+    "approaches": [
+      {
+        "name": "east_oncoming",
+        "x": 345.0,
+        "y": -300.0,
+        "yaw": 180.0,
+        "throttle": 0.55
+      }
+    ]
+  },
+  "actors": [],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion",
+    "oncoming_flow_count",
+    "arrival_gap_s"
+  ],
+  "behaviors_global": [
+    {
+      "trigger": {
+        "type": "time",
+        "t": 0.0
+      },
+      "action": {
+        "type": "set_signals",
+        "state": "off"
+      }
+    }
+  ],
+  "parameters": {
+    "traffic_throttle": {
+      "throttle": [
+        0.45,
+        0.7
+      ]
+    },
+    "ego_turn_delay_s": [
+      0.0,
+      3.0
+    ]
+  }
+}

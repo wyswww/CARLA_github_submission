@@ -1,0 +1,15 @@
+# Local CARLA / Unreal runtime
+runtime/
+CarlaSource/
+*.log
+**/Binaries/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Large generated output, keep only curated data/ in this repo
+outputs/

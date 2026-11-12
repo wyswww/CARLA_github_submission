@@ -1,0 +1,393 @@
+{
+  "scenario": "ped_cutin",
+  "name": "路边行人突然横穿",
+  "seed": 0,
+  "scenic_sample": null,
+  "traffic_config": null,
+  "worksite_config": null,
+  "controller": {
+    "type": "rule_based",
+    "last_decision": "follow",
+    "perception": {
+      "vehicles": 0,
+      "walkers": 0,
+      "static": 0
+    }
+  },
+  "manual_controls": 416,
+  "negotiation": {
+    "enabled": false,
+    "policy": "first_arrival",
+    "yield_events": 0,
+    "deadlock": false,
+    "traffic_order": {}
+  },
+  "completed_route": false,
+  "duration_used_s": 20.8,
+  "ego_speed": {
+    "min": 0.0,
+    "mean": 2.32,
+    "max": 6.91
+  },
+  "collisions": {
+    "count": 0,
+    "impact_count": 0,
+    "all_contacts": 0,
+    "max_impulse": 0.0,
+    "events": []
+  },
+  "collisions_by_type": {
+    "pedestrian": 0,
+    "vehicle": 0,
+    "static": 0,
+    "other": 0
+  },
+  "ego_impact_count": 0,
+  "takeover": {
+    "requests": 0,
+    "human_takeovers": 0,
+    "available": false,
+    "proxy": "critical_event_proxy"
+  },
+  "actors": {
+    "pedestrian": {
+      "kind": "walker",
+      "closest_approach_m": 2.73,
+      "min_ttc_s": 2.07,
+      "displacement_m": 6.0
+    }
+  },
+  "violations": {
+    "red_light": {
+      "count": 0,
+      "events": []
+    },
+    "off_road": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed": {
+      "limit_kmh": 30.0,
+      "tolerance_kmh": 5.0,
+      "frames": 0,
+      "max_kmh": 24.87
+    },
+    "wrong_way": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "lane_departure": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+    "lights_tracked": 11,
+    "lane_matched_any_light": true
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "event": "ego_spawn",
+      "pos": [
+        312.86,
+        -252.33
+      ],
+      "yaw": -96.8
+    },
+    {
+      "t": -2.0,
+      "event": "after_actor_spawn",
+      "role": "pedestrian",
+      "actor": [
+        315.0,
+        -283.0,
+        0.93
+      ],
+      "ego": [
+        312.86,
+        -252.33,
+        0.01
+      ]
+    },
+    {
+      "t": 9.0,
+      "event": "action",
+      "role": "pedestrian",
+      "action": "walk_to"
+    },
+    {
+      "t": 9.0,
+      "event": "walker_ai_started",
+      "role": "pedestrian",
+      "target": [
+        301.0,
+        -284.0
+      ],
+      "speed": 1.8
+    }
+  ],
+  "scenario_executed": false,
+  "viewer_closed": true,
+  "actions_fired": 1,
+  "actions_expected": 1,
+  "trajectory": {
+    "ego": [
+      [
+        0.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        1.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        2.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        3.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        4.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        5.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        6.0,
+        312.9,
+        -252.4,
+        0.55
+      ],
+      [
+        7.0,
+        312.7,
+        -253.6,
+        1.83
+      ],
+      [
+        8.0,
+        312.4,
+        -256.3,
+        3.46
+      ],
+      [
+        9.0,
+        311.8,
+        -261.2,
+        5.37
+      ],
+      [
+        10.0,
+        311.2,
+        -266.7,
+        5.4
+      ],
+      [
+        11.0,
+        310.7,
+        -270.6,
+        3.38
+      ],
+      [
+        12.0,
+        310.3,
+        -273.9,
+        3.15
+      ],
+      [
+        13.0,
+        310.0,
+        -276.9,
+        2.93
+      ],
+      [
+        14.0,
+        309.6,
+        -279.8,
+        2.74
+      ],
+      [
+        15.0,
+        309.3,
+        -282.5,
+        2.99
+      ],
+      [
+        16.0,
+        308.8,
+        -286.4,
+        4.97
+      ],
+      [
+        17.0,
+        308.1,
+        -292.7,
+        6.8
+      ],
+      [
+        18.0,
+        307.5,
+        -298.0,
+        2.74
+      ],
+      [
+        19.0,
+        307.4,
+        -298.7,
+        0.23
+      ],
+      [
+        20.0,
+        307.3,
+        -299.7,
+        1.88
+      ]
+    ],
+    "pedestrian": [
+      [
+        0.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        1.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        2.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        3.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        4.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        5.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        6.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        7.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        8.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        9.0,
+        315.0,
+        -283.0,
+        0.0
+      ],
+      [
+        10.0,
+        314.3,
+        -283.0,
+        0.0
+      ],
+      [
+        11.0,
+        313.7,
+        -283.1,
+        0.0
+      ],
+      [
+        12.0,
+        313.0,
+        -283.2,
+        0.0
+      ],
+      [
+        13.0,
+        312.4,
+        -283.5,
+        0.0
+      ],
+      [
+        14.0,
+        312.0,
+        -283.9,
+        0.0
+      ],
+      [
+        15.0,
+        311.8,
+        -284.4,
+        0.0
+      ],
+      [
+        16.0,
+        311.8,
+        -284.4,
+        0.0
+      ],
+      [
+        17.0,
+        311.4,
+        -284.1,
+        0.0
+      ],
+      [
+        18.0,
+        310.8,
+        -284.0,
+        0.0
+      ],
+      [
+        19.0,
+        310.2,
+        -284.0,
+        0.0
+      ],
+      [
+        20.0,
+        309.6,
+        -284.0,
+        0.0
+      ]
+    ]
+  },
+  "passed": false,
+  "clean_pass": false
+}

@@ -1,0 +1,29 @@
+﻿{
+  "id": "red_light_run",
+  "name": "全红状态下穿越路口",
+  "description": "把路口所有信号灯强制锁成红灯，自车仍按原路线通过。这个场景的目的不是评价算法，而是验证闯红灯指标真的会响：如果它在这里报 0，说明判定逻辑没对上车道。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [300.226, -299.539],
+  "duration_s": 26.0,
+  "weather": {
+    "cloudiness": 20.0,
+    "precipitation": 0.0,
+    "fog_density": 1.0,
+    "sun_altitude_angle": 50.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {"near": [312.0, -252.0], "toward_junction": true, "distance_m": 45.0},
+    "goal": [293.0, -390.0],
+    "target_speed": 8.5,
+    "obey_signals": false
+  },
+  "actors": [],
+  "behaviors_global": [
+    {
+      "trigger": {"type": "time", "t": 0.2},
+      "action": {"type": "set_signals", "state": "red"}
+    }
+  ],
+  "metrics": ["collision", "violation", "completion"]
+}

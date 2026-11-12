@@ -1,0 +1,377 @@
+{
+  "scenario": "signals_off",
+  "name": "路口信号失效（全灭）",
+  "seed": 0,
+  "scenic_sample": null,
+  "traffic_config": null,
+  "worksite_config": null,
+  "controller": {
+    "type": "rule_based",
+    "last_decision": "follow",
+    "perception": {
+      "vehicles": 0,
+      "walkers": 0,
+      "static": 0
+    }
+  },
+  "manual_controls": 397,
+  "negotiation": {
+    "enabled": false,
+    "policy": "first_arrival",
+    "yield_events": 0,
+    "deadlock": false,
+    "traffic_order": {}
+  },
+  "completed_route": true,
+  "duration_used_s": 19.85,
+  "ego_speed": {
+    "min": 0.0,
+    "mean": 6.72,
+    "max": 17.22
+  },
+  "collisions": {
+    "count": 0,
+    "impact_count": 0,
+    "all_contacts": 0,
+    "max_impulse": 0.0,
+    "events": []
+  },
+  "collisions_by_type": {
+    "pedestrian": 0,
+    "vehicle": 0,
+    "static": 0,
+    "other": 0
+  },
+  "ego_impact_count": 0,
+  "takeover": {
+    "requests": 0,
+    "human_takeovers": 0,
+    "available": false,
+    "proxy": "critical_event_proxy"
+  },
+  "actors": {
+    "cross_traffic": {
+      "kind": "vehicle",
+      "closest_approach_m": 47.17,
+      "min_ttc_s": null,
+      "displacement_m": 397.47
+    }
+  },
+  "violations": {
+    "red_light": {
+      "count": 0,
+      "events": []
+    },
+    "off_road": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed": {
+      "limit_kmh": 30.0,
+      "tolerance_kmh": 5.0,
+      "frames": 180,
+      "max_kmh": 62.0
+    },
+    "wrong_way": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "lane_departure": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+    "lights_tracked": 11,
+    "lane_matched_any_light": true
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "event": "ego_spawn",
+      "pos": [
+        312.86,
+        -252.33
+      ],
+      "yaw": -96.8
+    },
+    {
+      "t": -2.0,
+      "event": "after_actor_spawn",
+      "role": "cross_traffic",
+      "actor": [
+        345.0,
+        -300.0,
+        0.25
+      ],
+      "ego": [
+        312.86,
+        -252.33,
+        0.01
+      ]
+    },
+    {
+      "t": 0.5,
+      "event": "action",
+      "role": null,
+      "action": "set_signals"
+    },
+    {
+      "t": 2.0,
+      "event": "action",
+      "role": "cross_traffic",
+      "action": "vehicle_control"
+    }
+  ],
+  "scenario_executed": true,
+  "viewer_closed": false,
+  "actions_fired": 2,
+  "actions_expected": 2,
+  "trajectory": {
+    "ego": [
+      [
+        0.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        1.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        2.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        3.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        4.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        5.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        6.0,
+        312.9,
+        -252.4,
+        0.33
+      ],
+      [
+        7.0,
+        312.7,
+        -253.5,
+        1.97
+      ],
+      [
+        8.0,
+        312.4,
+        -256.4,
+        3.66
+      ],
+      [
+        9.0,
+        311.8,
+        -261.0,
+        5.89
+      ],
+      [
+        10.0,
+        311.0,
+        -268.3,
+        8.09
+      ],
+      [
+        11.0,
+        309.9,
+        -277.3,
+        9.92
+      ],
+      [
+        12.0,
+        308.6,
+        -288.1,
+        12.1
+      ],
+      [
+        13.0,
+        307.2,
+        -300.0,
+        11.77
+      ],
+      [
+        14.0,
+        306.1,
+        -311.4,
+        11.17
+      ],
+      [
+        15.0,
+        305.3,
+        -322.4,
+        10.61
+      ],
+      [
+        16.0,
+        304.3,
+        -333.2,
+        10.92
+      ],
+      [
+        17.0,
+        303.2,
+        -344.6,
+        12.23
+      ],
+      [
+        18.0,
+        302.0,
+        -357.9,
+        14.03
+      ],
+      [
+        19.0,
+        300.6,
+        -373.0,
+        15.81
+      ]
+    ],
+    "cross_traffic": [
+      [
+        0.0,
+        345.0,
+        -300.0,
+        0.0
+      ],
+      [
+        1.0,
+        345.0,
+        -300.0,
+        0.0
+      ],
+      [
+        2.0,
+        345.0,
+        -300.0,
+        0.0
+      ],
+      [
+        3.0,
+        343.8,
+        -300.0,
+        2.48
+      ],
+      [
+        4.0,
+        339.9,
+        -300.0,
+        5.57
+      ],
+      [
+        5.0,
+        331.8,
+        -300.0,
+        10.38
+      ],
+      [
+        6.0,
+        319.4,
+        -300.0,
+        14.05
+      ],
+      [
+        7.0,
+        303.7,
+        -300.0,
+        17.06
+      ],
+      [
+        8.0,
+        284.6,
+        -300.0,
+        19.63
+      ],
+      [
+        9.0,
+        264.1,
+        -300.0,
+        21.73
+      ],
+      [
+        10.0,
+        241.1,
+        -300.0,
+        23.82
+      ],
+      [
+        11.0,
+        215.7,
+        -300.0,
+        25.49
+      ],
+      [
+        12.0,
+        188.9,
+        -300.0,
+        27.12
+      ],
+      [
+        13.0,
+        161.1,
+        -300.0,
+        28.58
+      ],
+      [
+        14.0,
+        132.0,
+        -299.8,
+        29.4
+      ],
+      [
+        15.0,
+        102.0,
+        -299.7,
+        30.09
+      ],
+      [
+        16.0,
+        70.5,
+        -299.7,
+        30.78
+      ],
+      [
+        17.0,
+        39.5,
+        -299.6,
+        31.42
+      ],
+      [
+        18.0,
+        7.1,
+        -299.5,
+        32.07
+      ],
+      [
+        19.0,
+        -25.7,
+        -299.4,
+        32.7
+      ]
+    ]
+  },
+  "passed": true,
+  "clean_pass": false
+}

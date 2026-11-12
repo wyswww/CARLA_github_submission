@@ -1,0 +1,54 @@
+{
+  "source": "human_screen",
+  "human_driven": true,
+  "vr_supported": false,
+  "simulation_mode": "desktop",
+  "input_mode": "keyboard",
+  "view_mode": "first_person_hood",
+  "operator": "driver01",
+  "scenario_id": "signals_off",
+  "map": "Weigongcun/Maps/Weigongcun_ThreePhaseNoWalls",
+  "duration_simulation_s": 19.85,
+  "completed_route": true,
+  "collisions": {
+    "count": 0,
+    "impact_count": 0,
+    "all_contacts": 0,
+    "max_impulse": 0.0,
+    "events": []
+  },
+  "violations": {
+    "red_light": {
+      "count": 0,
+      "events": []
+    },
+    "off_road": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed": {
+      "limit_kmh": 30.0,
+      "tolerance_kmh": 5.0,
+      "frames": 180,
+      "max_kmh": 62.0
+    },
+    "wrong_way": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "lane_departure": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+    "lights_tracked": 11,
+    "lane_matched_any_light": true
+  },
+  "takeover": {
+    "requests": 0,
+    "human_takeovers": 0,
+    "available": false,
+    "proxy": "critical_event_proxy"
+  },
+  "control_events": 223
+}

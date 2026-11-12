@@ -1,0 +1,122 @@
+{
+  "id": "oncoming_intrusion",
+  "name": "对向车辆越线",
+  "description": "对向来车转向侵入自车车道，需通过轨迹复核是否真正越线。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 26.0,
+  "weather": {
+    "cloudiness": 25.0,
+    "precipitation": 0.0,
+    "fog_density": 2.0,
+    "sun_altitude_angle": 45.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        312.0,
+        -252.0
+      ],
+      "toward_junction": true,
+      "distance_m": 45.0
+    },
+    "goal": [
+      293.0,
+      -390.0
+    ],
+    "target_speed": 8.5,
+    "controller": "rule_based"
+  },
+  "actors": [
+    {
+      "role": "oncoming",
+      "kind": "vehicle",
+      "blueprint": "vehicle.lincoln.mkz*",
+      "spawn": {
+        "x": 300.0,
+        "y": -330.0,
+        "z": 0.3,
+        "yaw": 90.0
+      },
+      "behaviors": [
+        {
+          "trigger": {
+            "type": "time",
+            "t": 1.0
+          },
+          "action": {
+            "type": "vehicle_control",
+            "throttle": 0.6,
+            "steer": -0.35,
+            "intrusion_m": 1.8
+          }
+        },
+        {
+          "trigger": {
+            "type": "time",
+            "t": 5.0
+          },
+          "action": {
+            "type": "vehicle_control",
+            "throttle": 0.6,
+            "steer": 0.15
+          }
+        },
+        {
+          "trigger": {
+            "type": "time",
+            "t": 7.0
+          },
+          "action": {
+            "type": "vehicle_control",
+            "throttle": 0.0,
+            "brake": 1.0,
+            "steer": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion"
+  ],
+  "parameters": {
+    "oncoming": {
+      "y_range": [
+        -338.0,
+        -322.0
+      ],
+      "throttle": [
+        0.45,
+        0.75
+      ],
+      "steer": [
+        -0.5,
+        -0.25
+      ],
+      "recover_steer": [
+        0.05,
+        0.25
+      ],
+      "brake_t": [
+        6.0,
+        8.0
+      ],
+      "intrusion_m": [
+        0.8,
+        3.0
+      ],
+      "duration_s": [
+        4.0,
+        7.0
+      ]
+    }
+  }
+}

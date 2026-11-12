@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="2" date="2026-11-06" description="对向来车转向侵入自车车道，需通过轨迹复核是否真正越线。" author="Weigongcun scenario library" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="y_range" parameterType="double" value="-338.0" />
+    <ParameterDeclaration name="throttle" parameterType="double" value="0.45" />
+    <ParameterDeclaration name="steer" parameterType="double" value="-0.5" />
+    <ParameterDeclaration name="recover_steer" parameterType="double" value="0.05" />
+    <ParameterDeclaration name="brake_t" parameterType="double" value="6.0" />
+    <ParameterDeclaration name="intrusion_m" parameterType="double" value="0.8" />
+    <ParameterDeclaration name="duration_s" parameterType="double" value="4.0" />
+  </ParameterDeclarations>
+  <CatalogLocations>
+    <VehicleCatalog />
+  </CatalogLocations>
+  <RoadNetwork>
+    <LogicFile filepath="Weigongcun_ThreePhaseNoWalls" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="oncoming">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="312.0" y="-252.0" z="1.0" h="-96.8" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="oncoming">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="300.0" y="-330.0" z="0.3" h="90.0" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Act name="Scenario">
+      <ManeuverGroup maximumExecutionCount="1" name="Actors">
+        <Actors selectTriggeringEntities="false" />
+        <Maneuver name="Maneuver">
+          <Event name="oncoming_0" priority="overwrite">
+            <Action name="oncoming_0_action" />
+          </Event>
+          <Event name="oncoming_0" priority="overwrite">
+            <Action name="oncoming_0_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="6.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="6.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="oncoming_0_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="1.0" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+          <Event name="oncoming_1" priority="overwrite">
+            <Action name="oncoming_1_action" />
+          </Event>
+          <Event name="oncoming_1" priority="overwrite">
+            <Action name="oncoming_1_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="6.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="6.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="oncoming_1_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="5.0" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+          <Event name="oncoming_2" priority="overwrite">
+            <Action name="oncoming_2_action" />
+          </Event>
+          <Event name="oncoming_2" priority="overwrite">
+            <Action name="oncoming_2_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="0.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="0.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="oncoming_2_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="7.0" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+        </Maneuver>
+      </ManeuverGroup>
+    </Act>
+    <StopTrigger />
+  </Storyboard>
+</OpenSCENARIO>

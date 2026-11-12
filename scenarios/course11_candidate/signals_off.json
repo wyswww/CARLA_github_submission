@@ -1,0 +1,78 @@
+{
+  "id": "signals_off",
+  "name": "路口信号失效（全灭）",
+  "description": "进入路口前所有信号灯熄灭，等同于停电。没有信号分配路权时，自车必须自行判断冲突。这个场景检验的是决策层，而不是感知层。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 26.0,
+  "weather": {
+    "cloudiness": 30.0,
+    "precipitation": 0.0,
+    "fog_density": 2.0,
+    "sun_altitude_angle": 45.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        312.0,
+        -252.0
+      ],
+      "toward_junction": true,
+      "distance_m": 45.0
+    },
+    "goal": [
+      293.0,
+      -390.0
+    ],
+    "target_speed": 8.0,
+    "controller": "rule_based"
+  },
+  "actors": [
+    {
+      "role": "cross_traffic",
+      "kind": "vehicle",
+      "blueprint": "vehicle.lincoln.mkz*",
+      "spawn": {
+        "x": 345.0,
+        "y": -300.0,
+        "z": 0.3,
+        "yaw": 180.0
+      },
+      "behaviors": [
+        {
+          "trigger": {
+            "type": "time",
+            "t": 2.0
+          },
+          "action": {
+            "type": "vehicle_control",
+            "throttle": 0.7,
+            "steer": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "behaviors_global": [
+    {
+      "trigger": {
+        "type": "time",
+        "t": 0.5
+      },
+      "action": {
+        "type": "set_signals",
+        "state": "off"
+      }
+    }
+  ],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion"
+  ]
+}

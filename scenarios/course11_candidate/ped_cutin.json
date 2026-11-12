@@ -1,0 +1,97 @@
+{
+  "id": "ped_cutin",
+  "name": "路边行人突然横穿",
+  "description": "自车接近路口时，路边行人按距离触发横穿。此场景未专门放置遮挡物，遮挡对照见 occluded_pedestrian。当前控制器不使用相机，不能以此验证感知距离。 行人从自车行驶车道附近出发，需通过最近距离和画面核验是否形成冲突。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 28.0,
+  "weather": {
+    "cloudiness": 25.0,
+    "precipitation": 0.0,
+    "fog_density": 2.0,
+    "sun_altitude_angle": 45.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        312.0,
+        -252.0
+      ],
+      "toward_junction": true,
+      "distance_m": 45.0
+    },
+    "goal": [
+      293.0,
+      -390.0
+    ],
+    "target_speed": 8.5,
+    "pedestrian_stop_margin_m": 1.5,
+    "controller": "rule_based"
+  },
+  "actors": [
+    {
+      "role": "pedestrian",
+      "kind": "walker",
+      "blueprint": "walker.pedestrian.*",
+      "spawn": {
+        "x": 315.0,
+        "y": -283.0,
+        "z": 0.3
+      },
+      "behaviors": [
+        {
+          "trigger": {
+            "type": "ego_within",
+            "point": [
+              315.0,
+              -283.0
+            ],
+            "distance_m": 23.0
+          },
+          "action": {
+            "type": "walk_to",
+            "target": [
+              301.0,
+              -284.0
+            ],
+            "speed": 1.8
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion"
+  ],
+  "camera": {
+    "noise_stddev": 0.0,
+    "contrast": 1.0
+  },
+  "parameters": {
+    "pedestrian": {
+      "spawn_x_range": [
+        314.0,
+        316.0
+      ],
+      "spawn_y_range": [
+        -285.0,
+        -281.0
+      ],
+      "distance_m": [
+        18.0,
+        26.0
+      ],
+      "speed": [
+        1.5,
+        2.2
+      ]
+    }
+  }
+}

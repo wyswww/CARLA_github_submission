@@ -1,0 +1,6 @@
+numpy
+pygame
+Pillow
+
+# CARLA 0.10.0's PythonAPI is bundled with the CARLA package; it is not a pip
+# dependency. Scenic is optional and used only by sample_course11_scenic.py.

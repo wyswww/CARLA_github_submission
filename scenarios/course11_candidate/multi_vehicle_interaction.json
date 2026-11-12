@@ -1,0 +1,113 @@
+{
+  "id": "multi_vehicle_interaction",
+  "name": "无信号路口多车博弈",
+  "description": "信号关闭，自车与 2–4 辆来自不同进口的车辆按到达时间差先后驶入冲突区；车辆数量和到达间隔是参数，自车仍无协商策略，用于暴露抢行、冲突和死锁。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 32.0,
+  "weather": {
+    "cloudiness": 30.0,
+    "precipitation": 0.0,
+    "fog_density": 2.0,
+    "sun_altitude_angle": 45.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        312.0,
+        -252.0
+      ],
+      "toward_junction": true,
+      "distance_m": 45.0
+    },
+    "goal": [
+      293.0,
+      -390.0
+    ],
+    "target_speed": 8.0,
+    "obey_signals": false,
+    "controller": "rule_based"
+  },
+  "traffic": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "vehicle_count": 3,
+    "vehicle_count_range": [
+      2,
+      4
+    ],
+    "arrival_gap_s": 0.8,
+    "arrival_gap_range": [
+      0.2,
+      1.6
+    ],
+    "base_delay_s": 1.5,
+    "approaches": [
+      {
+        "name": "east",
+        "x": 345.0,
+        "y": -300.0,
+        "yaw": 180.0,
+        "throttle": 0.65
+      },
+      {
+        "name": "west",
+        "x": 255.0,
+        "y": -307.0,
+        "yaw": 0.0,
+        "throttle": 0.55
+      },
+      {
+        "name": "south",
+        "x": 300.0,
+        "y": -400.0,
+        "yaw": 90.0,
+        "throttle": 0.6
+      },
+      {
+        "name": "north",
+        "x": 322.0,
+        "y": -220.0,
+        "yaw": -90.0,
+        "throttle": 0.65
+      }
+    ]
+  },
+  "actors": [],
+  "behaviors_global": [
+    {
+      "trigger": {
+        "type": "time",
+        "t": 0.5
+      },
+      "action": {
+        "type": "set_signals",
+        "state": "off"
+      }
+    }
+  ],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion",
+    "traffic_vehicle_count",
+    "arrival_gap_s"
+  ],
+  "parameters": {
+    "traffic_throttle": {
+      "throttle": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  "negotiation": {
+    "enabled": true,
+    "policy": "first_arrival",
+    "conflict_radius_m": 18.0
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "fog_cutin",
+  "name": "浓雾中行人横穿",
+  "description": "在雾天环境中复现行人横穿，与晴天场景对照。当前控制器不读取图像，无法证明雾对感知距离或驾驶决策的影响；雾参数也不构成实测能见度。 行人从自车行驶车道附近出发，需通过最近距离和画面核验是否形成冲突。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 28.0,
+  "weather": {
+    "cloudiness": 90.0,
+    "precipitation": 0.0,
+    "fog_density": 80.0,
+    "fog_distance": 30.0,
+    "fog_falloff": 2.0,
+    "sun_altitude_angle": 30.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        312.0,
+        -252.0
+      ],
+      "toward_junction": true,
+      "distance_m": 45.0
+    },
+    "goal": [
+      293.0,
+      -390.0
+    ],
+    "target_speed": 8.5,
+    "pedestrian_stop_margin_m": 1.5,
+    "controller": "rule_based"
+  },
+  "actors": [
+    {
+      "role": "pedestrian",
+      "kind": "walker",
+      "blueprint": "walker.pedestrian.*",
+      "spawn": {
+        "x": 315.0,
+        "y": -283.0,
+        "z": 0.3
+      },
+      "behaviors": [
+        {
+          "trigger": {
+            "type": "ego_within",
+            "point": [
+              315.0,
+              -283.0
+            ],
+            "distance_m": 23.0
+          },
+          "action": {
+            "type": "walk_to",
+            "target": [
+              301.0,
+              -284.0
+            ],
+            "speed": 1.8
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion"
+  ],
+  "camera": {
+    "noise_stddev": 3.0,
+    "contrast": 0.85
+  },
+  "parameters": {
+    "weather": {
+      "fog_density": [
+        50.0,
+        100.0
+      ],
+      "sun_altitude_angle": [
+        20.0,
+        40.0
+      ],
+      "cloudiness": [
+        70.0,
+        100.0
+      ]
+    },
+    "camera": {
+      "noise_stddev": [
+        1.0,
+        6.0
+      ],
+      "contrast": [
+        0.65,
+        0.95
+      ]
+    },
+    "pedestrian": {
+      "spawn_x_range": [
+        314.0,
+        316.0
+      ],
+      "spawn_y_range": [
+        -285.0,
+        -281.0
+      ],
+      "distance_m": [
+        18.0,
+        26.0
+      ],
+      "speed": [
+        1.5,
+        2.2
+      ]
+    }
+  }
+}

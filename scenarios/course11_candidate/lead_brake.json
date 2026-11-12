@@ -1,0 +1,123 @@
+{
+  "id": "lead_brake",
+  "name": "前车路口前急刹",
+  "description": "自车跟随前车接近路口，前车在停止线前突然全力制动。考验自车的跟车距离控制与紧急制动响应，属于最常见的追尾诱因。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 26.0,
+  "weather": {
+    "cloudiness": 20.0,
+    "precipitation": 0.0,
+    "fog_density": 1.0,
+    "sun_altitude_angle": 50.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        312.0,
+        -248.0
+      ],
+      "toward_junction": true,
+      "distance_m": 55.0
+    },
+    "goal": [
+      293.0,
+      -390.0
+    ],
+    "target_speed": 9.0,
+    "controller": "rule_based"
+  },
+  "actors": [
+    {
+      "role": "lead",
+      "kind": "vehicle",
+      "blueprint": "vehicle.lincoln.mkz*",
+      "spawn": {
+        "x": 311.6,
+        "y": -272.0,
+        "z": 0.3
+      },
+      "behaviors": [
+        {
+          "trigger": {
+            "type": "time",
+            "t": 1.5
+          },
+          "action": {
+            "type": "vehicle_control",
+            "throttle": 0.75,
+            "steer": 0.0,
+            "target_speed_mps": 8.0
+          }
+        },
+        {
+          "trigger": {
+            "type": "time",
+            "t": 5.5
+          },
+          "action": {
+            "type": "vehicle_control",
+            "deceleration_mps2": 4.5,
+            "throttle": 0.0,
+            "brake": 0.0
+          }
+        },
+        {
+          "trigger": {
+            "type": "time",
+            "t": 9.5
+          },
+          "action": {
+            "type": "vehicle_control",
+            "throttle": 0.7,
+            "brake": 0.0,
+            "steer": 0.0,
+            "target_speed_mps": 6.0
+          }
+        }
+      ]
+    }
+  ],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion"
+  ],
+  "parameters": {
+    "lead_brake": {
+      "gap_m": [
+        20.0,
+        30.0
+      ],
+      "throttle": [
+        0.55,
+        0.85
+      ],
+      "brake": [
+        0.55,
+        1.0
+      ],
+      "brake_delay": [
+        -1.0,
+        1.0
+      ],
+      "restart_throttle": [
+        0.5,
+        0.8
+      ],
+      "target_speed_mps": [
+        6.0,
+        9.0
+      ],
+      "deceleration_mps2": [
+        3.0,
+        6.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="2" date="2026-11-06" description="设置负太阳高度角并复现行人横穿。当前控制器不读取图像，不能据此评估低照度识别性能；是否有足够路灯和车灯须另行画面核验。" author="Weigongcun scenario library" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="sun_altitude_angle" parameterType="double" value="-15.0" />
+    <ParameterDeclaration name="fog_density" parameterType="double" value="1.0" />
+    <ParameterDeclaration name="noise_stddev" parameterType="double" value="4.0" />
+    <ParameterDeclaration name="contrast" parameterType="double" value="0.7" />
+    <ParameterDeclaration name="spawn_x_range" parameterType="double" value="320.0" />
+    <ParameterDeclaration name="spawn_y_range" parameterType="double" value="-285.0" />
+    <ParameterDeclaration name="distance_m" parameterType="double" value="18.0" />
+    <ParameterDeclaration name="speed" parameterType="double" value="1.3" />
+  </ParameterDeclarations>
+  <CatalogLocations>
+    <VehicleCatalog />
+  </CatalogLocations>
+  <RoadNetwork>
+    <LogicFile filepath="Weigongcun_ThreePhaseNoWalls" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="pedestrian">
+      <Pedestrian model="walker.pedestrian.*" mass="70">
+        <BoundingBox dimX="0.6" dimY="0.6" dimZ="1.8" />
+      </Pedestrian>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="312.0" y="-252.0" z="1.0" h="-96.8" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="pedestrian">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="321.5" y="-283.0" z="0.3" h="0.0" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Act name="Scenario">
+      <ManeuverGroup maximumExecutionCount="1" name="Actors">
+        <Actors selectTriggeringEntities="false" />
+        <Maneuver name="Maneuver" />
+      </ManeuverGroup>
+    </Act>
+    <StopTrigger />
+  </Storyboard>
+</OpenSCENARIO>

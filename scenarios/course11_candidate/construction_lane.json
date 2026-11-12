@@ -1,0 +1,77 @@
+{
+  "id": "construction_lane",
+  "name": "施工占道与工人",
+  "description": "用参数生成封闭车道数、施工区长度、锥桶和工人；自车在锥桶前停车，因车道被占用而未到达目标属于预期。",
+  "map": "Weigongcun_ThreePhaseNoWalls",
+  "junction_centre": [
+    300.226,
+    -299.539
+  ],
+  "duration_s": 28.0,
+  "weather": {
+    "cloudiness": 25.0,
+    "precipitation": 0.0,
+    "fog_density": 2.0,
+    "sun_altitude_angle": 45.0
+  },
+  "ego": {
+    "blueprint": "vehicle.lincoln.mkz*",
+    "spawn": {
+      "near": [
+        312.0,
+        -252.0
+      ],
+      "toward_junction": true,
+      "distance_m": 45.0
+    },
+    "goal": [
+      293.0,
+      -390.0
+    ],
+    "target_speed": 8.5,
+    "obey_signals": false,
+    "controller": "rule_based"
+  },
+  "worksite": {
+    "lane_center": [
+      311.0,
+      -266.0
+    ],
+    "closed_lanes": 1,
+    "closed_lanes_range": [
+      1,
+      2
+    ],
+    "zone_length_m": 6.0,
+    "zone_length_range": [
+      4.0,
+      12.0
+    ],
+    "lane_width_m": 3.5,
+    "cone_blueprint": "static.prop.trafficcone01",
+    "worker": true,
+    "worker_delay_s": 2.0,
+    "worker_speed": 0.5
+  },
+  "actors": [],
+  "metrics": [
+    "collision",
+    "min_distance",
+    "min_ttc",
+    "completion",
+    "closed_lanes",
+    "zone_length_m"
+  ],
+  "parameters": {
+    "worksite": {
+      "closed_lanes": [
+        1.0,
+        2.0
+      ],
+      "zone_length_m": [
+        4.0,
+        12.0
+      ]
+    }
+  }
+}

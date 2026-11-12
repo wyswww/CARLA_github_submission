@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="2" date="2026-11-06" description="进入路口前所有信号灯熄灭，等同于停电。没有信号分配路权时，自车必须自行判断冲突。这个场景检验的是决策层，而不是感知层。" author="Weigongcun scenario library" />
+  <ParameterDeclarations />
+  <CatalogLocations>
+    <VehicleCatalog />
+  </CatalogLocations>
+  <RoadNetwork>
+    <LogicFile filepath="Weigongcun_ThreePhaseNoWalls" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="cross_traffic">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="312.0" y="-252.0" z="1.0" h="-96.8" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="cross_traffic">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="345.0" y="-300.0" z="0.3" h="180.0" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Act name="Scenario">
+      <ManeuverGroup maximumExecutionCount="1" name="Actors">
+        <Actors selectTriggeringEntities="false" />
+        <Maneuver name="Maneuver">
+          <Event name="cross_traffic_0" priority="overwrite">
+            <Action name="cross_traffic_0_action" />
+          </Event>
+          <Event name="cross_traffic_0" priority="overwrite">
+            <Action name="cross_traffic_0_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="7.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="7.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="cross_traffic_0_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="2.0" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+        </Maneuver>
+      </ManeuverGroup>
+    </Act>
+    <StopTrigger />
+  </Storyboard>
+</OpenSCENARIO>

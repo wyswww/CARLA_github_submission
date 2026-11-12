@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="2" date="2026-11-06" description="信号关闭，自车与 2–4 辆来自不同进口的车辆按到达时间差先后驶入冲突区；车辆数量和到达间隔是参数，自车仍无协商策略，用于暴露抢行、冲突和死锁。" author="Weigongcun scenario library" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="throttle" parameterType="double" value="0.5" />
+  </ParameterDeclarations>
+  <CatalogLocations>
+    <VehicleCatalog />
+  </CatalogLocations>
+  <RoadNetwork>
+    <LogicFile filepath="Weigongcun_ThreePhaseNoWalls" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="traffic_1">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="traffic_2">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="traffic_3">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="312.0" y="-252.0" z="1.0" h="-96.8" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="traffic_1">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="345.0" y="-300.0" z="0.3" h="180.0" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="traffic_2">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="255.0" y="-307.0" z="0.3" h="0.0" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="traffic_3">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="300.0" y="-400.0" z="0.3" h="90.0" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Act name="Scenario">
+      <ManeuverGroup maximumExecutionCount="1" name="Actors">
+        <Actors selectTriggeringEntities="false" />
+        <Maneuver name="Maneuver">
+          <Event name="traffic_1_0" priority="overwrite">
+            <Action name="traffic_1_0_action" />
+          </Event>
+          <Event name="traffic_1_0" priority="overwrite">
+            <Action name="traffic_1_0_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="6.5">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="6.5" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="traffic_1_0_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="1.5" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+          <Event name="traffic_2_0" priority="overwrite">
+            <Action name="traffic_2_0_action" />
+          </Event>
+          <Event name="traffic_2_0" priority="overwrite">
+            <Action name="traffic_2_0_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="5.5">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="5.5" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="traffic_2_0_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="2.3" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+          <Event name="traffic_3_0" priority="overwrite">
+            <Action name="traffic_3_0_action" />
+          </Event>
+          <Event name="traffic_3_0" priority="overwrite">
+            <Action name="traffic_3_0_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="6.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="6.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="traffic_3_0_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="3.1" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+        </Maneuver>
+      </ManeuverGroup>
+    </Act>
+    <StopTrigger />
+  </Storyboard>
+</OpenSCENARIO>

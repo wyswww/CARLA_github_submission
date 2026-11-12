@@ -1,0 +1,61 @@
+{
+  "source": "human_screen",
+  "human_driven": true,
+  "vr_supported": false,
+  "simulation_mode": "desktop",
+  "input_mode": "keyboard",
+  "view_mode": "first_person_hood",
+  "operator": "driver01",
+  "scenario_id": "multi_vehicle_interaction",
+  "map": "Weigongcun/Maps/Weigongcun_ThreePhaseNoWalls",
+  "duration_simulation_s": 32.0,
+  "completed_route": false,
+  "collisions": {
+    "count": 1,
+    "impact_count": 1,
+    "all_contacts": 1,
+    "max_impulse": 4013.5,
+    "events": [
+      {
+        "t": 24.95,
+        "role": "traffic_2",
+        "other": "static.unknown",
+        "impulse": 4013.5
+      }
+    ]
+  },
+  "violations": {
+    "red_light": {
+      "count": 0,
+      "events": []
+    },
+    "off_road": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed": {
+      "limit_kmh": 30.0,
+      "tolerance_kmh": 5.0,
+      "frames": 402,
+      "max_kmh": 57.83
+    },
+    "wrong_way": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "lane_departure": {
+      "frames": 49,
+      "seconds": 2.45
+    },
+    "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+    "lights_tracked": 11,
+    "lane_matched_any_light": true
+  },
+  "takeover": {
+    "requests": 1,
+    "human_takeovers": 0,
+    "available": false,
+    "proxy": "critical_event_proxy"
+  },
+  "control_events": 454
+}

@@ -1,0 +1,371 @@
+{
+  "scenario": "oncoming_intrusion",
+  "name": "对向车辆越线",
+  "seed": 0,
+  "scenic_sample": null,
+  "traffic_config": null,
+  "worksite_config": null,
+  "controller": {
+    "type": "rule_based",
+    "last_decision": "follow",
+    "perception": {
+      "vehicles": 0,
+      "walkers": 0,
+      "static": 0
+    }
+  },
+  "manual_controls": 373,
+  "negotiation": {
+    "enabled": false,
+    "policy": "first_arrival",
+    "yield_events": 0,
+    "deadlock": false,
+    "traffic_order": {}
+  },
+  "completed_route": true,
+  "duration_used_s": 18.65,
+  "ego_speed": {
+    "min": 0.0,
+    "mean": 7.39,
+    "max": 13.77
+  },
+  "collisions": {
+    "count": 0,
+    "impact_count": 0,
+    "all_contacts": 0,
+    "max_impulse": 0.0,
+    "events": []
+  },
+  "collisions_by_type": {
+    "pedestrian": 0,
+    "vehicle": 0,
+    "static": 0,
+    "other": 0
+  },
+  "ego_impact_count": 0,
+  "takeover": {
+    "requests": 1,
+    "human_takeovers": 0,
+    "available": false,
+    "proxy": "critical_event_proxy"
+  },
+  "actors": {
+    "oncoming": {
+      "kind": "vehicle",
+      "closest_approach_m": 22.12,
+      "min_ttc_s": null,
+      "displacement_m": 61.48
+    }
+  },
+  "violations": {
+    "red_light": {
+      "count": 0,
+      "events": []
+    },
+    "off_road": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "speed": {
+      "limit_kmh": 30.0,
+      "tolerance_kmh": 5.0,
+      "frames": 186,
+      "max_kmh": 49.56
+    },
+    "wrong_way": {
+      "frames": 0,
+      "seconds": 0.0
+    },
+    "lane_departure": {
+      "frames": 37,
+      "seconds": 1.85
+    },
+    "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+    "lights_tracked": 11,
+    "lane_matched_any_light": true
+  },
+  "events": [
+    {
+      "t": 0.0,
+      "event": "ego_spawn",
+      "pos": [
+        312.86,
+        -252.33
+      ],
+      "yaw": -96.8
+    },
+    {
+      "t": -2.0,
+      "event": "after_actor_spawn",
+      "role": "oncoming",
+      "actor": [
+        300.0,
+        -330.0,
+        0.23
+      ],
+      "ego": [
+        312.86,
+        -252.33,
+        0.01
+      ]
+    },
+    {
+      "t": 1.0,
+      "event": "action",
+      "role": "oncoming",
+      "action": "vehicle_control"
+    },
+    {
+      "t": 5.0,
+      "event": "action",
+      "role": "oncoming",
+      "action": "vehicle_control"
+    },
+    {
+      "t": 7.0,
+      "event": "action",
+      "role": "oncoming",
+      "action": "vehicle_control"
+    }
+  ],
+  "scenario_executed": true,
+  "viewer_closed": false,
+  "actions_fired": 3,
+  "actions_expected": 3,
+  "trajectory": {
+    "ego": [
+      [
+        0.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        1.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        2.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        3.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        4.0,
+        312.9,
+        -252.3,
+        0.0
+      ],
+      [
+        5.0,
+        312.8,
+        -253.1,
+        1.53
+      ],
+      [
+        6.0,
+        312.5,
+        -255.4,
+        3.14
+      ],
+      [
+        7.0,
+        312.0,
+        -259.5,
+        5.19
+      ],
+      [
+        8.0,
+        311.3,
+        -265.9,
+        7.9
+      ],
+      [
+        9.0,
+        310.3,
+        -274.2,
+        8.68
+      ],
+      [
+        10.0,
+        309.0,
+        -284.6,
+        11.77
+      ],
+      [
+        11.0,
+        307.6,
+        -296.8,
+        12.31
+      ],
+      [
+        12.0,
+        306.1,
+        -309.8,
+        13.67
+      ],
+      [
+        13.0,
+        305.1,
+        -323.5,
+        12.85
+      ],
+      [
+        14.0,
+        303.2,
+        -336.0,
+        12.21
+      ],
+      [
+        15.0,
+        302.3,
+        -348.0,
+        11.47
+      ],
+      [
+        16.0,
+        302.5,
+        -359.0,
+        10.9
+      ],
+      [
+        17.0,
+        302.2,
+        -370.1,
+        11.36
+      ],
+      [
+        18.0,
+        301.7,
+        -382.5,
+        13.09
+      ]
+    ],
+    "oncoming": [
+      [
+        0.0,
+        300.0,
+        -330.0,
+        0.0
+      ],
+      [
+        1.0,
+        300.0,
+        -330.0,
+        0.0
+      ],
+      [
+        2.0,
+        300.1,
+        -329.1,
+        1.88
+      ],
+      [
+        3.0,
+        300.5,
+        -326.2,
+        3.89
+      ],
+      [
+        4.0,
+        302.3,
+        -321.2,
+        6.87
+      ],
+      [
+        5.0,
+        307.2,
+        -314.0,
+        10.45
+      ],
+      [
+        6.0,
+        314.8,
+        -304.7,
+        13.19
+      ],
+      [
+        7.0,
+        323.0,
+        -292.6,
+        15.28
+      ],
+      [
+        8.0,
+        329.2,
+        -282.5,
+        8.88
+      ],
+      [
+        9.0,
+        332.1,
+        -277.9,
+        1.89
+      ],
+      [
+        10.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        11.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        12.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        13.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        14.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        15.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        16.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        17.0,
+        332.2,
+        -277.7,
+        0.0
+      ],
+      [
+        18.0,
+        332.2,
+        -277.7,
+        0.0
+      ]
+    ]
+  },
+  "passed": true,
+  "clean_pass": false
+}

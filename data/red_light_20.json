@@ -1,0 +1,4973 @@
+{
+  "map": "Weigongcun/Maps/Weigongcun_ThreePhaseNoWalls",
+  "repeats": 20,
+  "randomize": true,
+  "seed": 2026,
+  "execution_count": 20,
+  "safety_pass_count": 0,
+  "generated_at": "20261106_173525",
+  "runs": [
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 0,
+      "scenic_sample": {
+        "ego_speed_factor": 0.924,
+        "event_delay": 0.003,
+        "pedestrian_speed_factor": 1.028,
+        "vehicle_throttle_factor": 1.072,
+        "duration_s": 31.14
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 18.0,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.48,
+        "max": 7.86
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.05,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.05,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.05,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 28.3
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.05,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.05,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.05,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -261.8,
+            7.62
+          ],
+          [
+            3.0,
+            310.8,
+            -269.5,
+            7.83
+          ],
+          [
+            4.0,
+            309.9,
+            -277.3,
+            7.84
+          ],
+          [
+            5.0,
+            309.0,
+            -285.1,
+            7.85
+          ],
+          [
+            6.0,
+            308.1,
+            -292.9,
+            7.86
+          ],
+          [
+            7.0,
+            307.1,
+            -300.7,
+            7.84
+          ],
+          [
+            8.0,
+            306.2,
+            -308.5,
+            7.85
+          ],
+          [
+            9.0,
+            305.4,
+            -316.3,
+            7.85
+          ],
+          [
+            10.0,
+            304.7,
+            -324.1,
+            7.83
+          ],
+          [
+            11.0,
+            304.0,
+            -331.9,
+            7.84
+          ],
+          [
+            12.0,
+            303.3,
+            -339.7,
+            7.85
+          ],
+          [
+            13.0,
+            302.7,
+            -347.5,
+            7.85
+          ],
+          [
+            14.0,
+            302.1,
+            -355.3,
+            7.83
+          ],
+          [
+            15.0,
+            301.4,
+            -363.2,
+            7.84
+          ],
+          [
+            16.0,
+            300.8,
+            -371.0,
+            7.85
+          ],
+          [
+            17.0,
+            300.1,
+            -378.8,
+            7.86
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 0
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 1,
+      "scenic_sample": {
+        "ego_speed_factor": 0.922,
+        "event_delay": -0.036,
+        "pedestrian_speed_factor": 0.903,
+        "vehicle_throttle_factor": 0.964,
+        "duration_s": 31.2
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 18.05,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.47,
+        "max": 7.84
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.05,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.05,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.05,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 28.23
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.05,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.05,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.05,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -261.8,
+            7.6
+          ],
+          [
+            3.0,
+            310.8,
+            -269.5,
+            7.82
+          ],
+          [
+            4.0,
+            309.9,
+            -277.3,
+            7.83
+          ],
+          [
+            5.0,
+            309.0,
+            -285.0,
+            7.84
+          ],
+          [
+            6.0,
+            308.1,
+            -292.8,
+            7.81
+          ],
+          [
+            7.0,
+            307.2,
+            -300.6,
+            7.82
+          ],
+          [
+            8.0,
+            306.3,
+            -308.4,
+            7.83
+          ],
+          [
+            9.0,
+            305.4,
+            -316.1,
+            7.84
+          ],
+          [
+            10.0,
+            304.7,
+            -323.9,
+            7.81
+          ],
+          [
+            11.0,
+            304.0,
+            -331.7,
+            7.83
+          ],
+          [
+            12.0,
+            303.3,
+            -339.5,
+            7.84
+          ],
+          [
+            13.0,
+            302.7,
+            -347.3,
+            7.81
+          ],
+          [
+            14.0,
+            302.1,
+            -355.1,
+            7.82
+          ],
+          [
+            15.0,
+            301.4,
+            -362.9,
+            7.83
+          ],
+          [
+            16.0,
+            300.8,
+            -370.7,
+            7.84
+          ],
+          [
+            17.0,
+            300.1,
+            -378.5,
+            7.81
+          ],
+          [
+            18.0,
+            299.5,
+            -386.3,
+            7.46
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 1
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 2,
+      "scenic_sample": {
+        "ego_speed_factor": 0.971,
+        "event_delay": -0.321,
+        "pedestrian_speed_factor": 0.907,
+        "vehicle_throttle_factor": 0.972,
+        "duration_s": 29.78
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 17.2,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.84,
+        "max": 8.26
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 29.75
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.1,
+            8.0
+          ],
+          [
+            3.0,
+            310.7,
+            -270.2,
+            8.26
+          ],
+          [
+            4.0,
+            309.8,
+            -278.4,
+            8.26
+          ],
+          [
+            5.0,
+            308.8,
+            -286.6,
+            8.26
+          ],
+          [
+            6.0,
+            307.8,
+            -294.8,
+            8.26
+          ],
+          [
+            7.0,
+            306.9,
+            -302.9,
+            8.26
+          ],
+          [
+            8.0,
+            305.9,
+            -311.1,
+            8.26
+          ],
+          [
+            9.0,
+            305.1,
+            -319.3,
+            8.26
+          ],
+          [
+            10.0,
+            304.4,
+            -327.5,
+            8.26
+          ],
+          [
+            11.0,
+            303.7,
+            -335.8,
+            8.26
+          ],
+          [
+            12.0,
+            303.0,
+            -344.0,
+            8.26
+          ],
+          [
+            13.0,
+            302.3,
+            -352.2,
+            8.26
+          ],
+          [
+            14.0,
+            301.6,
+            -360.4,
+            8.26
+          ],
+          [
+            15.0,
+            301.0,
+            -368.6,
+            8.26
+          ],
+          [
+            16.0,
+            300.3,
+            -376.8,
+            8.26
+          ],
+          [
+            17.0,
+            299.6,
+            -385.1,
+            8.26
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 2
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 3,
+      "scenic_sample": {
+        "ego_speed_factor": 1.044,
+        "event_delay": -0.016,
+        "pedestrian_speed_factor": 1.131,
+        "vehicle_throttle_factor": 1.049,
+        "duration_s": 27.9
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 16.1,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.38,
+        "max": 8.88
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 31.97
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.5,
+            8.59
+          ],
+          [
+            3.0,
+            310.6,
+            -271.2,
+            8.87
+          ],
+          [
+            4.0,
+            309.6,
+            -280.0,
+            8.86
+          ],
+          [
+            5.0,
+            308.5,
+            -288.8,
+            8.88
+          ],
+          [
+            6.0,
+            307.5,
+            -297.6,
+            8.87
+          ],
+          [
+            7.0,
+            306.5,
+            -306.4,
+            8.85
+          ],
+          [
+            8.0,
+            305.5,
+            -315.2,
+            8.88
+          ],
+          [
+            9.0,
+            304.7,
+            -324.1,
+            8.86
+          ],
+          [
+            10.0,
+            303.9,
+            -332.9,
+            8.85
+          ],
+          [
+            11.0,
+            303.2,
+            -341.7,
+            8.87
+          ],
+          [
+            12.0,
+            302.4,
+            -350.5,
+            8.86
+          ],
+          [
+            13.0,
+            301.7,
+            -359.4,
+            8.85
+          ],
+          [
+            14.0,
+            301.0,
+            -368.2,
+            8.87
+          ],
+          [
+            15.0,
+            300.3,
+            -377.0,
+            8.86
+          ],
+          [
+            16.0,
+            299.5,
+            -385.9,
+            8.74
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 3
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 4,
+      "scenic_sample": {
+        "ego_speed_factor": 0.957,
+        "event_delay": -0.128,
+        "pedestrian_speed_factor": 1.025,
+        "vehicle_throttle_factor": 0.994,
+        "duration_s": 30.17
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 17.45,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.73,
+        "max": 8.14
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 29.31
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.0,
+            7.89
+          ],
+          [
+            3.0,
+            310.8,
+            -270.0,
+            8.11
+          ],
+          [
+            4.0,
+            309.8,
+            -278.1,
+            8.11
+          ],
+          [
+            5.0,
+            308.9,
+            -286.1,
+            8.11
+          ],
+          [
+            6.0,
+            307.9,
+            -294.2,
+            8.11
+          ],
+          [
+            7.0,
+            307.0,
+            -302.3,
+            8.11
+          ],
+          [
+            8.0,
+            306.0,
+            -310.3,
+            8.11
+          ],
+          [
+            9.0,
+            305.2,
+            -318.4,
+            8.11
+          ],
+          [
+            10.0,
+            304.4,
+            -326.5,
+            8.11
+          ],
+          [
+            11.0,
+            303.8,
+            -334.6,
+            8.11
+          ],
+          [
+            12.0,
+            303.1,
+            -342.7,
+            8.11
+          ],
+          [
+            13.0,
+            302.4,
+            -350.8,
+            8.11
+          ],
+          [
+            14.0,
+            301.8,
+            -358.9,
+            8.11
+          ],
+          [
+            15.0,
+            301.1,
+            -367.0,
+            8.11
+          ],
+          [
+            16.0,
+            300.4,
+            -375.1,
+            8.11
+          ],
+          [
+            17.0,
+            299.7,
+            -383.2,
+            8.11
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 4
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 5,
+      "scenic_sample": {
+        "ego_speed_factor": 1.033,
+        "event_delay": -0.168,
+        "pedestrian_speed_factor": 1.094,
+        "vehicle_throttle_factor": 1.057,
+        "duration_s": 28.17
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 16.3,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.29,
+        "max": 8.79
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.9,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.9,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.9,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 31.63
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.9,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.9,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.9,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.4,
+            8.5
+          ],
+          [
+            3.0,
+            310.6,
+            -271.1,
+            8.78
+          ],
+          [
+            4.0,
+            309.6,
+            -279.8,
+            8.77
+          ],
+          [
+            5.0,
+            308.6,
+            -288.5,
+            8.76
+          ],
+          [
+            6.0,
+            307.6,
+            -297.2,
+            8.78
+          ],
+          [
+            7.0,
+            306.5,
+            -305.9,
+            8.78
+          ],
+          [
+            8.0,
+            305.6,
+            -314.6,
+            8.77
+          ],
+          [
+            9.0,
+            304.7,
+            -323.3,
+            8.75
+          ],
+          [
+            10.0,
+            304.0,
+            -332.1,
+            8.78
+          ],
+          [
+            11.0,
+            303.2,
+            -340.8,
+            8.77
+          ],
+          [
+            12.0,
+            302.5,
+            -349.5,
+            8.76
+          ],
+          [
+            13.0,
+            301.8,
+            -358.3,
+            8.75
+          ],
+          [
+            14.0,
+            301.1,
+            -367.0,
+            8.78
+          ],
+          [
+            15.0,
+            300.4,
+            -375.8,
+            8.77
+          ],
+          [
+            16.0,
+            299.6,
+            -384.5,
+            8.76
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 5
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 6,
+      "scenic_sample": {
+        "ego_speed_factor": 1.066,
+        "event_delay": 0.082,
+        "pedestrian_speed_factor": 1.096,
+        "vehicle_throttle_factor": 1.031,
+        "duration_s": 27.39
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 15.8,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.53,
+        "max": 9.07
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 32.64
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.6,
+            -262.6,
+            8.77
+          ],
+          [
+            3.0,
+            310.6,
+            -271.5,
+            9.05
+          ],
+          [
+            4.0,
+            309.5,
+            -280.5,
+            9.03
+          ],
+          [
+            5.0,
+            308.5,
+            -289.5,
+            9.06
+          ],
+          [
+            6.0,
+            307.4,
+            -298.5,
+            9.04
+          ],
+          [
+            7.0,
+            306.4,
+            -307.5,
+            9.06
+          ],
+          [
+            8.0,
+            305.4,
+            -316.5,
+            9.04
+          ],
+          [
+            9.0,
+            304.5,
+            -325.5,
+            9.06
+          ],
+          [
+            10.0,
+            303.8,
+            -334.5,
+            9.04
+          ],
+          [
+            11.0,
+            303.0,
+            -343.5,
+            9.06
+          ],
+          [
+            12.0,
+            302.3,
+            -352.5,
+            9.05
+          ],
+          [
+            13.0,
+            301.6,
+            -361.5,
+            9.06
+          ],
+          [
+            14.0,
+            300.8,
+            -370.6,
+            9.05
+          ],
+          [
+            15.0,
+            300.1,
+            -379.6,
+            9.07
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 6
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 7,
+      "scenic_sample": {
+        "ego_speed_factor": 0.982,
+        "event_delay": 0.453,
+        "pedestrian_speed_factor": 0.998,
+        "vehicle_throttle_factor": 1.012,
+        "duration_s": 29.48
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 17.05,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.92,
+        "max": 8.35
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 30.07
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.2,
+            8.09
+          ],
+          [
+            3.0,
+            310.7,
+            -270.4,
+            8.35
+          ],
+          [
+            4.0,
+            309.8,
+            -278.6,
+            8.35
+          ],
+          [
+            5.0,
+            308.8,
+            -286.9,
+            8.35
+          ],
+          [
+            6.0,
+            307.8,
+            -295.2,
+            8.35
+          ],
+          [
+            7.0,
+            306.8,
+            -303.5,
+            8.35
+          ],
+          [
+            8.0,
+            305.9,
+            -311.8,
+            8.35
+          ],
+          [
+            9.0,
+            305.0,
+            -320.0,
+            8.35
+          ],
+          [
+            10.0,
+            304.3,
+            -328.3,
+            8.35
+          ],
+          [
+            11.0,
+            303.6,
+            -336.7,
+            8.35
+          ],
+          [
+            12.0,
+            302.9,
+            -345.0,
+            8.35
+          ],
+          [
+            13.0,
+            302.2,
+            -353.3,
+            8.35
+          ],
+          [
+            14.0,
+            301.6,
+            -361.6,
+            8.35
+          ],
+          [
+            15.0,
+            300.9,
+            -369.9,
+            8.35
+          ],
+          [
+            16.0,
+            300.2,
+            -378.2,
+            8.35
+          ],
+          [
+            17.0,
+            299.5,
+            -386.5,
+            7.98
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 7
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 8,
+      "scenic_sample": {
+        "ego_speed_factor": 0.915,
+        "event_delay": -0.14,
+        "pedestrian_speed_factor": 1.102,
+        "vehicle_throttle_factor": 0.91,
+        "duration_s": 31.42
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 18.2,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.42,
+        "max": 7.78
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 28.02
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -261.7,
+            7.54
+          ],
+          [
+            3.0,
+            310.8,
+            -269.4,
+            7.76
+          ],
+          [
+            4.0,
+            309.9,
+            -277.1,
+            7.77
+          ],
+          [
+            5.0,
+            309.0,
+            -284.8,
+            7.78
+          ],
+          [
+            6.0,
+            308.1,
+            -292.5,
+            7.75
+          ],
+          [
+            7.0,
+            307.2,
+            -300.2,
+            7.76
+          ],
+          [
+            8.0,
+            306.3,
+            -308.0,
+            7.77
+          ],
+          [
+            9.0,
+            305.5,
+            -315.7,
+            7.78
+          ],
+          [
+            10.0,
+            304.7,
+            -323.4,
+            7.76
+          ],
+          [
+            11.0,
+            304.0,
+            -331.1,
+            7.77
+          ],
+          [
+            12.0,
+            303.4,
+            -338.9,
+            7.78
+          ],
+          [
+            13.0,
+            302.8,
+            -346.6,
+            7.75
+          ],
+          [
+            14.0,
+            302.1,
+            -354.4,
+            7.76
+          ],
+          [
+            15.0,
+            301.5,
+            -362.1,
+            7.77
+          ],
+          [
+            16.0,
+            300.9,
+            -369.9,
+            7.78
+          ],
+          [
+            17.0,
+            300.2,
+            -377.6,
+            7.76
+          ],
+          [
+            18.0,
+            299.6,
+            -385.3,
+            7.77
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 8
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 9,
+      "scenic_sample": {
+        "ego_speed_factor": 1.063,
+        "event_delay": 0.295,
+        "pedestrian_speed_factor": 1.136,
+        "vehicle_throttle_factor": 0.907,
+        "duration_s": 27.46
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 15.85,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.51,
+        "max": 9.04
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 32.55
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.6,
+            -262.6,
+            8.74
+          ],
+          [
+            3.0,
+            310.6,
+            -271.5,
+            9.03
+          ],
+          [
+            4.0,
+            309.5,
+            -280.4,
+            9.01
+          ],
+          [
+            5.0,
+            308.5,
+            -289.4,
+            9.03
+          ],
+          [
+            6.0,
+            307.4,
+            -298.3,
+            9.01
+          ],
+          [
+            7.0,
+            306.4,
+            -307.3,
+            9.04
+          ],
+          [
+            8.0,
+            305.4,
+            -316.3,
+            9.02
+          ],
+          [
+            9.0,
+            304.6,
+            -325.3,
+            9.0
+          ],
+          [
+            10.0,
+            303.8,
+            -334.2,
+            9.03
+          ],
+          [
+            11.0,
+            303.0,
+            -343.2,
+            9.01
+          ],
+          [
+            12.0,
+            302.3,
+            -352.2,
+            9.03
+          ],
+          [
+            13.0,
+            301.6,
+            -361.2,
+            9.01
+          ],
+          [
+            14.0,
+            300.8,
+            -370.2,
+            9.04
+          ],
+          [
+            15.0,
+            300.1,
+            -379.2,
+            9.02
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 9
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 10,
+      "scenic_sample": {
+        "ego_speed_factor": 1.076,
+        "event_delay": -0.444,
+        "pedestrian_speed_factor": 1.043,
+        "vehicle_throttle_factor": 1.072,
+        "duration_s": 27.16
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 15.7,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.61,
+        "max": 9.15
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 32.95
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.6,
+            -262.7,
+            8.85
+          ],
+          [
+            3.0,
+            310.6,
+            -271.6,
+            9.14
+          ],
+          [
+            4.0,
+            309.5,
+            -280.7,
+            9.11
+          ],
+          [
+            5.0,
+            308.4,
+            -289.8,
+            9.13
+          ],
+          [
+            6.0,
+            307.4,
+            -298.9,
+            9.15
+          ],
+          [
+            7.0,
+            306.3,
+            -307.9,
+            9.13
+          ],
+          [
+            8.0,
+            305.3,
+            -317.0,
+            9.15
+          ],
+          [
+            9.0,
+            304.5,
+            -326.1,
+            9.13
+          ],
+          [
+            10.0,
+            303.7,
+            -335.2,
+            9.15
+          ],
+          [
+            11.0,
+            303.0,
+            -344.3,
+            9.13
+          ],
+          [
+            12.0,
+            302.2,
+            -353.4,
+            9.15
+          ],
+          [
+            13.0,
+            301.5,
+            -362.5,
+            9.13
+          ],
+          [
+            14.0,
+            300.7,
+            -371.6,
+            9.15
+          ],
+          [
+            15.0,
+            300.0,
+            -380.7,
+            9.13
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 10
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 11,
+      "scenic_sample": {
+        "ego_speed_factor": 0.951,
+        "event_delay": 0.055,
+        "pedestrian_speed_factor": 1.114,
+        "vehicle_throttle_factor": 0.962,
+        "duration_s": 30.34
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 17.55,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.69,
+        "max": 8.09
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.0,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 29.12
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.0,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.0,
+            7.84
+          ],
+          [
+            3.0,
+            310.8,
+            -269.9,
+            8.06
+          ],
+          [
+            4.0,
+            309.8,
+            -277.9,
+            8.06
+          ],
+          [
+            5.0,
+            308.9,
+            -285.9,
+            8.06
+          ],
+          [
+            6.0,
+            307.9,
+            -294.0,
+            8.07
+          ],
+          [
+            7.0,
+            307.0,
+            -302.0,
+            8.07
+          ],
+          [
+            8.0,
+            306.1,
+            -310.0,
+            8.08
+          ],
+          [
+            9.0,
+            305.2,
+            -318.0,
+            8.08
+          ],
+          [
+            10.0,
+            304.5,
+            -326.1,
+            8.08
+          ],
+          [
+            11.0,
+            303.8,
+            -334.1,
+            8.09
+          ],
+          [
+            12.0,
+            303.1,
+            -342.2,
+            8.09
+          ],
+          [
+            13.0,
+            302.5,
+            -350.2,
+            8.06
+          ],
+          [
+            14.0,
+            301.8,
+            -358.3,
+            8.06
+          ],
+          [
+            15.0,
+            301.2,
+            -366.3,
+            8.07
+          ],
+          [
+            16.0,
+            300.5,
+            -374.3,
+            8.07
+          ],
+          [
+            17.0,
+            299.8,
+            -382.4,
+            8.07
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 11
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 12,
+      "scenic_sample": {
+        "ego_speed_factor": 0.918,
+        "event_delay": -0.024,
+        "pedestrian_speed_factor": 0.927,
+        "vehicle_throttle_factor": 1.09,
+        "duration_s": 31.32
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 18.15,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.44,
+        "max": 7.82
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 28.14
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -261.8,
+            7.57
+          ],
+          [
+            3.0,
+            310.8,
+            -269.4,
+            7.78
+          ],
+          [
+            4.0,
+            309.9,
+            -277.2,
+            7.79
+          ],
+          [
+            5.0,
+            309.0,
+            -284.9,
+            7.8
+          ],
+          [
+            6.0,
+            308.1,
+            -292.6,
+            7.78
+          ],
+          [
+            7.0,
+            307.2,
+            -300.4,
+            7.79
+          ],
+          [
+            8.0,
+            306.3,
+            -308.1,
+            7.8
+          ],
+          [
+            9.0,
+            305.5,
+            -315.9,
+            7.81
+          ],
+          [
+            10.0,
+            304.7,
+            -323.6,
+            7.82
+          ],
+          [
+            11.0,
+            304.0,
+            -331.4,
+            7.79
+          ],
+          [
+            12.0,
+            303.4,
+            -339.2,
+            7.8
+          ],
+          [
+            13.0,
+            302.7,
+            -346.9,
+            7.81
+          ],
+          [
+            14.0,
+            302.1,
+            -354.7,
+            7.78
+          ],
+          [
+            15.0,
+            301.5,
+            -362.5,
+            7.79
+          ],
+          [
+            16.0,
+            300.8,
+            -370.2,
+            7.8
+          ],
+          [
+            17.0,
+            300.2,
+            -378.0,
+            7.78
+          ],
+          [
+            18.0,
+            299.5,
+            -385.8,
+            7.79
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 12
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 13,
+      "scenic_sample": {
+        "ego_speed_factor": 1.091,
+        "event_delay": 0.183,
+        "pedestrian_speed_factor": 1.034,
+        "vehicle_throttle_factor": 1.088,
+        "duration_s": 26.83
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 15.5,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.72,
+        "max": 9.28
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.8,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.8,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.8,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 33.41
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.8,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.8,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.8,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.6,
+            -262.7,
+            8.97
+          ],
+          [
+            3.0,
+            310.6,
+            -271.8,
+            9.26
+          ],
+          [
+            4.0,
+            309.5,
+            -281.0,
+            9.28
+          ],
+          [
+            5.0,
+            308.4,
+            -290.2,
+            9.25
+          ],
+          [
+            6.0,
+            307.3,
+            -299.4,
+            9.27
+          ],
+          [
+            7.0,
+            306.2,
+            -308.6,
+            9.24
+          ],
+          [
+            8.0,
+            305.3,
+            -317.8,
+            9.26
+          ],
+          [
+            9.0,
+            304.4,
+            -327.1,
+            9.27
+          ],
+          [
+            10.0,
+            303.6,
+            -336.3,
+            9.25
+          ],
+          [
+            11.0,
+            302.9,
+            -345.5,
+            9.27
+          ],
+          [
+            12.0,
+            302.1,
+            -354.8,
+            9.28
+          ],
+          [
+            13.0,
+            301.4,
+            -364.0,
+            9.26
+          ],
+          [
+            14.0,
+            300.6,
+            -373.2,
+            9.27
+          ],
+          [
+            15.0,
+            299.8,
+            -382.5,
+            9.25
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 13
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 14,
+      "scenic_sample": {
+        "ego_speed_factor": 0.976,
+        "event_delay": 0.058,
+        "pedestrian_speed_factor": 1.043,
+        "vehicle_throttle_factor": 0.999,
+        "duration_s": 29.64
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 17.15,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.87,
+        "max": 8.3
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 29.89
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.1,
+            8.04
+          ],
+          [
+            3.0,
+            310.7,
+            -270.3,
+            8.3
+          ],
+          [
+            4.0,
+            309.8,
+            -278.5,
+            8.3
+          ],
+          [
+            5.0,
+            308.8,
+            -286.7,
+            8.3
+          ],
+          [
+            6.0,
+            307.8,
+            -295.0,
+            8.3
+          ],
+          [
+            7.0,
+            306.8,
+            -303.2,
+            8.3
+          ],
+          [
+            8.0,
+            305.9,
+            -311.4,
+            8.3
+          ],
+          [
+            9.0,
+            305.1,
+            -319.7,
+            8.3
+          ],
+          [
+            10.0,
+            304.3,
+            -327.9,
+            8.3
+          ],
+          [
+            11.0,
+            303.6,
+            -336.2,
+            8.3
+          ],
+          [
+            12.0,
+            302.9,
+            -344.4,
+            8.3
+          ],
+          [
+            13.0,
+            302.3,
+            -352.7,
+            8.3
+          ],
+          [
+            14.0,
+            301.6,
+            -360.9,
+            8.3
+          ],
+          [
+            15.0,
+            300.9,
+            -369.2,
+            8.3
+          ],
+          [
+            16.0,
+            300.2,
+            -377.5,
+            8.3
+          ],
+          [
+            17.0,
+            299.5,
+            -385.7,
+            8.3
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 14
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 15,
+      "scenic_sample": {
+        "ego_speed_factor": 0.909,
+        "event_delay": 0.393,
+        "pedestrian_speed_factor": 1.045,
+        "vehicle_throttle_factor": 1.063,
+        "duration_s": 31.6
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 18.3,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 7.37,
+        "max": 7.73
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 3.1,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 27.84
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 3.1,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.8,
+            -261.7,
+            7.49
+          ],
+          [
+            3.0,
+            310.9,
+            -269.3,
+            7.71
+          ],
+          [
+            4.0,
+            309.9,
+            -277.0,
+            7.72
+          ],
+          [
+            5.0,
+            309.0,
+            -284.6,
+            7.73
+          ],
+          [
+            6.0,
+            308.1,
+            -292.3,
+            7.71
+          ],
+          [
+            7.0,
+            307.2,
+            -299.9,
+            7.72
+          ],
+          [
+            8.0,
+            306.3,
+            -307.6,
+            7.73
+          ],
+          [
+            9.0,
+            305.5,
+            -315.3,
+            7.71
+          ],
+          [
+            10.0,
+            304.8,
+            -323.0,
+            7.72
+          ],
+          [
+            11.0,
+            304.1,
+            -330.7,
+            7.73
+          ],
+          [
+            12.0,
+            303.4,
+            -338.3,
+            7.71
+          ],
+          [
+            13.0,
+            302.8,
+            -346.0,
+            7.72
+          ],
+          [
+            14.0,
+            302.2,
+            -353.7,
+            7.73
+          ],
+          [
+            15.0,
+            301.6,
+            -361.4,
+            7.71
+          ],
+          [
+            16.0,
+            300.9,
+            -369.1,
+            7.72
+          ],
+          [
+            17.0,
+            300.3,
+            -376.8,
+            7.73
+          ],
+          [
+            18.0,
+            299.6,
+            -384.5,
+            7.71
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 15
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 16,
+      "scenic_sample": {
+        "ego_speed_factor": 1.056,
+        "event_delay": 0.103,
+        "pedestrian_speed_factor": 0.958,
+        "vehicle_throttle_factor": 0.93,
+        "duration_s": 27.62
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 15.95,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.46,
+        "max": 8.98
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 32.33
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.6,
+            8.69
+          ],
+          [
+            3.0,
+            310.6,
+            -271.4,
+            8.97
+          ],
+          [
+            4.0,
+            309.6,
+            -280.3,
+            8.96
+          ],
+          [
+            5.0,
+            308.5,
+            -289.2,
+            8.98
+          ],
+          [
+            6.0,
+            307.4,
+            -298.1,
+            8.97
+          ],
+          [
+            7.0,
+            306.4,
+            -307.0,
+            8.95
+          ],
+          [
+            8.0,
+            305.4,
+            -315.9,
+            8.98
+          ],
+          [
+            9.0,
+            304.6,
+            -324.8,
+            8.96
+          ],
+          [
+            10.0,
+            303.8,
+            -333.7,
+            8.95
+          ],
+          [
+            11.0,
+            303.1,
+            -342.7,
+            8.97
+          ],
+          [
+            12.0,
+            302.4,
+            -351.6,
+            8.96
+          ],
+          [
+            13.0,
+            301.6,
+            -360.5,
+            8.94
+          ],
+          [
+            14.0,
+            300.9,
+            -369.5,
+            8.97
+          ],
+          [
+            15.0,
+            300.2,
+            -378.4,
+            8.96
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 16
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 17,
+      "scenic_sample": {
+        "ego_speed_factor": 0.996,
+        "event_delay": 0.118,
+        "pedestrian_speed_factor": 1.067,
+        "vehicle_throttle_factor": 1.091,
+        "duration_s": 29.1
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 16.85,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.02,
+        "max": 8.47
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.95,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 30.49
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.95,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.7,
+            -262.2,
+            8.2
+          ],
+          [
+            3.0,
+            310.7,
+            -270.6,
+            8.47
+          ],
+          [
+            4.0,
+            309.7,
+            -278.9,
+            8.47
+          ],
+          [
+            5.0,
+            308.7,
+            -287.3,
+            8.47
+          ],
+          [
+            6.0,
+            307.7,
+            -295.7,
+            8.47
+          ],
+          [
+            7.0,
+            306.7,
+            -304.1,
+            8.47
+          ],
+          [
+            8.0,
+            305.8,
+            -312.5,
+            8.47
+          ],
+          [
+            9.0,
+            305.0,
+            -320.9,
+            8.47
+          ],
+          [
+            10.0,
+            304.2,
+            -329.4,
+            8.47
+          ],
+          [
+            11.0,
+            303.5,
+            -337.8,
+            8.47
+          ],
+          [
+            12.0,
+            302.8,
+            -346.2,
+            8.47
+          ],
+          [
+            13.0,
+            302.1,
+            -354.6,
+            8.47
+          ],
+          [
+            14.0,
+            301.4,
+            -363.1,
+            8.47
+          ],
+          [
+            15.0,
+            300.7,
+            -371.5,
+            8.47
+          ],
+          [
+            16.0,
+            300.0,
+            -379.9,
+            8.47
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 17
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 18,
+      "scenic_sample": {
+        "ego_speed_factor": 1.085,
+        "event_delay": 0.236,
+        "pedestrian_speed_factor": 0.927,
+        "vehicle_throttle_factor": 1.046,
+        "duration_s": 26.96
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 15.55,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.67,
+        "max": 9.23
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.8,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.8,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.8,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 33.22
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.8,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.8,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.8,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.6,
+            -262.7,
+            8.92
+          ],
+          [
+            3.0,
+            310.6,
+            -271.8,
+            9.21
+          ],
+          [
+            4.0,
+            309.5,
+            -280.9,
+            9.23
+          ],
+          [
+            5.0,
+            308.4,
+            -290.1,
+            9.21
+          ],
+          [
+            6.0,
+            307.3,
+            -299.2,
+            9.22
+          ],
+          [
+            7.0,
+            306.3,
+            -308.3,
+            9.2
+          ],
+          [
+            8.0,
+            305.3,
+            -317.5,
+            9.22
+          ],
+          [
+            9.0,
+            304.4,
+            -326.7,
+            9.2
+          ],
+          [
+            10.0,
+            303.6,
+            -335.9,
+            9.21
+          ],
+          [
+            11.0,
+            302.9,
+            -345.0,
+            9.23
+          ],
+          [
+            12.0,
+            302.2,
+            -354.2,
+            9.21
+          ],
+          [
+            13.0,
+            301.4,
+            -363.4,
+            9.23
+          ],
+          [
+            14.0,
+            300.7,
+            -372.6,
+            9.2
+          ],
+          [
+            15.0,
+            299.9,
+            -381.8,
+            9.22
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 18
+    },
+    {
+      "scenario": "red_light_run",
+      "name": "全红状态下穿越路口",
+      "seed": 19,
+      "scenic_sample": {
+        "ego_speed_factor": 1.08,
+        "event_delay": -0.081,
+        "pedestrian_speed_factor": 1.117,
+        "vehicle_throttle_factor": 1.029,
+        "duration_s": 27.07
+      },
+      "traffic_config": null,
+      "worksite_config": null,
+      "negotiation": {
+        "enabled": false,
+        "policy": "first_arrival",
+        "yield_events": 0,
+        "deadlock": false,
+        "traffic_order": {}
+      },
+      "completed_route": true,
+      "duration_used_s": 15.65,
+      "ego_speed": {
+        "min": 0.0,
+        "mean": 8.64,
+        "max": 9.19
+      },
+      "collisions": {
+        "count": 0,
+        "impact_count": 0,
+        "all_contacts": 0,
+        "max_impulse": 0.0,
+        "events": []
+      },
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      },
+      "ego_impact_count": 0,
+      "takeover": {
+        "requests": 3,
+        "human_takeovers": 0,
+        "available": false,
+        "proxy": "critical_event_proxy"
+      },
+      "actors": {},
+      "violations": {
+        "red_light": {
+          "count": 3,
+          "events": [
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 0.0
+            },
+            {
+              "t": 2.85,
+              "light_id": 4,
+              "state": "Red",
+              "lateral_offset_m": 3.5
+            }
+          ]
+        },
+        "off_road": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed": {
+          "limit_kmh": 30.0,
+          "tolerance_kmh": 5.0,
+          "frames": 0,
+          "max_kmh": 33.07
+        },
+        "wrong_way": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "lane_departure": {
+          "frames": 0,
+          "seconds": 0.0
+        },
+        "speed_limit": "scenario ego.speed_limit_kmh, not OpenDRIVE",
+        "lights_tracked": 11,
+        "lane_matched_any_light": true
+      },
+      "events": [
+        {
+          "t": 0.0,
+          "event": "ego_spawn",
+          "pos": [
+            312.86,
+            -252.33
+          ],
+          "yaw": -96.8
+        },
+        {
+          "t": 0.2,
+          "event": "action",
+          "role": null,
+          "action": "set_signals"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 0.0,
+          "event": "red_light"
+        },
+        {
+          "t": 2.85,
+          "light_id": 4,
+          "state": "Red",
+          "lateral_offset_m": 3.5,
+          "event": "red_light"
+        }
+      ],
+      "scenario_executed": true,
+      "viewer_closed": false,
+      "actions_fired": 1,
+      "actions_expected": 1,
+      "trajectory": {
+        "ego": [
+          [
+            0.0,
+            312.9,
+            -252.3,
+            0.0
+          ],
+          [
+            1.0,
+            312.6,
+            -254.8,
+            5.4
+          ],
+          [
+            2.0,
+            311.6,
+            -262.7,
+            8.88
+          ],
+          [
+            3.0,
+            310.6,
+            -271.7,
+            9.17
+          ],
+          [
+            4.0,
+            309.5,
+            -280.8,
+            9.15
+          ],
+          [
+            5.0,
+            308.4,
+            -289.9,
+            9.17
+          ],
+          [
+            6.0,
+            307.3,
+            -299.0,
+            9.19
+          ],
+          [
+            7.0,
+            306.3,
+            -308.1,
+            9.17
+          ],
+          [
+            8.0,
+            305.3,
+            -317.2,
+            9.18
+          ],
+          [
+            9.0,
+            304.5,
+            -326.4,
+            9.16
+          ],
+          [
+            10.0,
+            303.7,
+            -335.5,
+            9.18
+          ],
+          [
+            11.0,
+            302.9,
+            -344.6,
+            9.16
+          ],
+          [
+            12.0,
+            302.2,
+            -353.8,
+            9.18
+          ],
+          [
+            13.0,
+            301.4,
+            -362.9,
+            9.16
+          ],
+          [
+            14.0,
+            300.7,
+            -372.0,
+            9.18
+          ],
+          [
+            15.0,
+            299.9,
+            -381.2,
+            9.16
+          ]
+        ]
+      },
+      "passed": false,
+      "clean_pass": false,
+      "repeat": 19
+    }
+  ]
+}

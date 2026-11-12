@@ -1,0 +1,143 @@
+<?xml version='1.0' encoding='utf-8'?>
+<OpenSCENARIO>
+  <FileHeader revMajor="1" revMinor="2" date="2026-11-06" description="自车跟随前车接近路口，前车在停止线前突然全力制动。考验自车的跟车距离控制与紧急制动响应，属于最常见的追尾诱因。" author="Weigongcun scenario library" />
+  <ParameterDeclarations>
+    <ParameterDeclaration name="gap_m" parameterType="double" value="20.0" />
+    <ParameterDeclaration name="throttle" parameterType="double" value="0.55" />
+    <ParameterDeclaration name="brake" parameterType="double" value="0.55" />
+    <ParameterDeclaration name="brake_delay" parameterType="double" value="-1.0" />
+    <ParameterDeclaration name="restart_throttle" parameterType="double" value="0.5" />
+    <ParameterDeclaration name="target_speed_mps" parameterType="double" value="6.0" />
+    <ParameterDeclaration name="deceleration_mps2" parameterType="double" value="3.0" />
+  </ParameterDeclarations>
+  <CatalogLocations>
+    <VehicleCatalog />
+  </CatalogLocations>
+  <RoadNetwork>
+    <LogicFile filepath="Weigongcun_ThreePhaseNoWalls" />
+  </RoadNetwork>
+  <Entities>
+    <ScenarioObject name="Ego">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+    <ScenarioObject name="lead">
+      <Vehicle vehicleCategory="car" model="vehicle.lincoln.mkz*">
+        <BoundingBox dimX="4.5" dimY="1.9" dimZ="1.5" />
+        <Axles frontAxle="1.5" rearAxle="1.4" maxSteering="0.5" wheelDiameter="0.6" trackWidth="1.6" />
+      </Vehicle>
+    </ScenarioObject>
+  </Entities>
+  <Storyboard>
+    <Init>
+      <Actions>
+        <Private entityRef="Ego">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="312.0" y="-248.0" z="1.0" h="-96.8" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+        <Private entityRef="lead">
+          <PrivateAction>
+            <TeleportAction>
+              <Position>
+                <WorldPosition x="311.6" y="-272.0" z="0.3" h="0.0" />
+              </Position>
+            </TeleportAction>
+          </PrivateAction>
+        </Private>
+      </Actions>
+    </Init>
+    <Act name="Scenario">
+      <ManeuverGroup maximumExecutionCount="1" name="Actors">
+        <Actors selectTriggeringEntities="false" />
+        <Maneuver name="Maneuver">
+          <Event name="lead_0" priority="overwrite">
+            <Action name="lead_0_action" />
+          </Event>
+          <Event name="lead_0" priority="overwrite">
+            <Action name="lead_0_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="8.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="8.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="lead_0_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="1.5" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+          <Event name="lead_1" priority="overwrite">
+            <Action name="lead_1_action" />
+          </Event>
+          <Event name="lead_1" priority="overwrite">
+            <Action name="lead_1_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="0.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="0.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="lead_1_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="5.5" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+          <Event name="lead_2" priority="overwrite">
+            <Action name="lead_2_action" />
+          </Event>
+          <Event name="lead_2" priority="overwrite">
+            <Action name="lead_2_action">
+              <LongitudinalAction>
+                <SpeedAction>
+                  <SpeedActionDynamics dynamicsShape="step" value="6.0">
+                    <Dimensions width="0" length="0" height="0" />
+                  </SpeedActionDynamics>
+                  <SpeedActionTarget>
+                    <AbsoluteTargetSpeed value="6.0" />
+                  </SpeedActionTarget>
+                </SpeedAction>
+              </LongitudinalAction>
+            </Action>
+            <StartTrigger>
+              <ConditionGroup>
+                <Condition name="lead_2_time" delay="0" conditionEdge="rising">
+                  <ByValueCondition>
+                    <SimulationTimeCondition value="9.5" rule="greaterThan" />
+                  </ByValueCondition>
+                </Condition>
+              </ConditionGroup>
+            </StartTrigger>
+          </Event>
+        </Maneuver>
+      </ManeuverGroup>
+    </Act>
+    <StopTrigger />
+  </Storyboard>
+</OpenSCENARIO>
