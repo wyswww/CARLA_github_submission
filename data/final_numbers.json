@@ -1,0 +1,235 @@
+{
+  "canonical_source": "data/rule_20.json",
+  "source_generated_at": "20261109_173114",
+  "seed": 2026,
+  "repeats": 20,
+  "randomize": true,
+  "scenario_count": 11,
+  "run_count": 220,
+  "executed_runs": 220,
+  "actions_fired": 418,
+  "actions_expected": 418,
+  "passed_runs": 173,
+  "pass_rate": 0.7864,
+  "clean_pass_runs": 170,
+  "clean_pass_rate": 0.7727,
+  "ego_collision_runs": 25,
+  "ego_collision_rate": 0.1136,
+  "ego_impact_events": 31,
+  "collisions_by_type": {
+    "pedestrian": 0,
+    "vehicle": 29,
+    "static": 2,
+    "other": 0
+  },
+  "red_light_runs": 0,
+  "red_light_events": 0,
+  "speed_runs": 8,
+  "wrong_way_runs": 13,
+  "lane_departure_runs": 15,
+  "offroad_runs": 10,
+  "takeover_requests": 69,
+  "takeover_runs": 25,
+  "human_takeovers": 0,
+  "note": "Quote only these numbers. Regenerate with `python scripts/reconcile_final_numbers.py --canonical`.",
+  "per_scenario": [
+    {
+      "scenario": "construction_lane",
+      "name": "施工占道与工人",
+      "runs": 20,
+      "executed": 20,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "clean_passes": 0,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "fog_cutin",
+      "name": "浓雾中行人横穿",
+      "runs": 20,
+      "executed": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "clean_passes": 20,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "lead_brake",
+      "name": "前车路口前急刹",
+      "runs": 20,
+      "executed": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "clean_passes": 17,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "multi_vehicle_interaction",
+      "name": "无信号路口多车博弈",
+      "runs": 20,
+      "executed": 20,
+      "passed": 5,
+      "pass_rate": 0.25,
+      "clean_passes": 5,
+      "ego_collision_runs": 15,
+      "ego_impact_count": 21,
+      "collision_count": 63,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 19,
+        "static": 2,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "night_cutin",
+      "name": "夜间行人横穿（低照度）",
+      "runs": 20,
+      "executed": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "clean_passes": 20,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "occluded_pedestrian",
+      "name": "路侧停车遮挡下的行人横穿",
+      "runs": 20,
+      "executed": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "clean_passes": 20,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "oncoming_intrusion",
+      "name": "对向车辆越线",
+      "runs": 20,
+      "executed": 20,
+      "passed": 17,
+      "pass_rate": 0.85,
+      "clean_passes": 17,
+      "ego_collision_runs": 1,
+      "ego_impact_count": 1,
+      "collision_count": 4,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 1,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "ped_cutin",
+      "name": "路边行人突然横穿",
+      "runs": 20,
+      "executed": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "clean_passes": 20,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "rain_pedestrian",
+      "name": "雨天行人横穿",
+      "runs": 20,
+      "executed": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "clean_passes": 20,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "signals_off",
+      "name": "路口信号失效（全灭）",
+      "runs": 20,
+      "executed": 20,
+      "passed": 11,
+      "pass_rate": 0.55,
+      "clean_passes": 11,
+      "ego_collision_runs": 9,
+      "ego_impact_count": 9,
+      "collision_count": 30,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 9,
+        "static": 0,
+        "other": 0
+      }
+    },
+    {
+      "scenario": "unprotected_left",
+      "name": "无保护左转与对向直行",
+      "runs": 20,
+      "executed": 20,
+      "passed": 20,
+      "pass_rate": 1.0,
+      "clean_passes": 20,
+      "ego_collision_runs": 0,
+      "ego_impact_count": 0,
+      "collision_count": 0,
+      "collisions_by_type": {
+        "pedestrian": 0,
+        "vehicle": 0,
+        "static": 0,
+        "other": 0
+      }
+    }
+  ]
+}

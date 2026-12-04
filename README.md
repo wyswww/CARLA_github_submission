@@ -121,6 +121,9 @@ powershell -ExecutionPolicy Bypass -File .\scripts\start_manual_scenario.ps1 `
 
 ## 数据与报告
 
+- [技术报告](docs/技术报告.md)（研究问题—方法—实验—结论，主报告）
+- [数据口径说明](docs/数据口径说明.md)（**先读这个**：唯一权威数字是 173/220，机读版 `data/final_numbers.json`）
+- [视角对照实验方案](docs/实验方案_视角对照.md)（替代 VR/屏幕效率对比的设计与工具）
 - [最终交付说明](docs/纯软件项目最终交付说明.md)
 - [自动驾驶程序测试报告](docs/自动驾驶程序测试报告.md)
 - [场景库验收报告](docs/场景库验收报告.md)
